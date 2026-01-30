@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Murqab Law Firm - Legal Excellence</title>
+    <meta name="description" content="Leading law firm providing comprehensive legal services">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-balance-scale"></i>
+                    <span data-translate="siteName">Al Murqab Law Firm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" data-translate="navHome">Home</a></li>
+                    <li><a href="#about" data-translate="navAbout">About Us</a></li>
+                    <li><a href="#services" data-translate="navServices">Services</a></li>
+                    <li><a href="#attorneys" data-translate="navAttorneys">Attorneys</a></li>
+                    <li><a href="#contact" data-translate="navContact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <section id="home" class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background: linear-gradient(135deg, #2c2c2c 0%, #4a4a4a 100%);">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%);">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-slide" style="background: linear-gradient(135deg, #000000 0%, #2c2c2c 100%);">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+        
+        <!-- Slider Navigation -->
+        <div class="slider-nav">
+            <button class="slider-btn prev-btn" id="prevSlide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-btn next-btn" id="nextSlide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <!-- Slider Dots -->
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <h1 data-translate="heroTitle">Excellence in Legal Services</h1>
+                <p data-translate="heroSubtitle">Professional legal representation with integrity and dedication</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-translate="btnConsultation">Free Consultation</a>
+                    <a href="#services" class="btn btn-secondary" data-translate="btnServices">Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="aboutTitle">About Al Murqab Law Firm</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="aboutText1">Al Murqab Law Firm is a leading legal practice committed to providing exceptional legal services across various practice areas. With years of experience and a team of dedicated professionals, we deliver results-oriented solutions tailored to our clients' needs.</p>
+                    <p data-translate="aboutText2">Our firm is built on the foundation of integrity, professionalism, and client satisfaction. We understand that legal matters can be complex and stressful, which is why we strive to make the legal process as smooth and transparent as possible.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <h3>100+</h3>
+                            <p data-translate="statClients">Satisfied Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>90%</h3>
+                            <p data-translate="statSuccess">Success Rate</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>3+</h3>
+                            <p data-translate="statYears">Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="servicesTitle">Our Legal Services</h2>
+                <div class="divider"></div>
+                <p data-translate="servicesSubtitle">Comprehensive legal solutions tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 data-translate="serviceCorporate">Corporate Law</h3>
+                    <p data-translate="serviceCorporateDesc">Business formation, contracts, mergers, and corporate governance</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-translate="serviceRealEstate">Real Estate Law</h3>
+                    <p data-translate="serviceRealEstateDesc">Property transactions, leasing, and real estate disputes</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 data-translate="serviceFamily">Family Law</h3>
+                    <p data-translate="serviceFamilyDesc">Divorce, custody, inheritance, and family disputes</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3 data-translate="serviceCivil">Civil Litigation</h3>
+                    <p data-translate="serviceCivilDesc">Court representation and dispute resolution</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 data-translate="serviceCriminal">Criminal Defense</h3>
+                    <p data-translate="serviceCriminalDesc">Legal defense for criminal cases and investigations</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 data-translate="serviceLabor">Labor Law</h3>
+                    <p data-translate="serviceLaborDesc">Employment contracts, disputes, and labor rights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attorneys Section -->
+    <section id="attorneys" class="attorneys">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="attorneysTitle">Our Legal Team</h2>
+                <div class="divider"></div>
+                <p data-translate="attorneysSubtitle">Experienced professionals dedicated to your success</p>
+            </div>
+            <div class="attorneys-grid">
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 data-translate="attorney1Name">Senior Partner</h3>
+                    <p class="attorney-title" data-translate="attorney1Title">Managing Partner</p>
+                    <p data-translate="attorney1Desc">Specializing in corporate and commercial law with over 3 years of experience</p>
+                </div>
+                <div class="attorney-card">
+                    <div class="attorney-image">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 data-translate="attorney2Name">katab</h3>
+                    <p class="attorney-title" data-translate="attorney2Title">Senior Attorney</p>
+                    <p data-translate="attorney2Desc">Expert in civil litigation and dispute resolution</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-translate="contactTitle">Contact Us</h2>
+                <div class="divider"></div>
+                <p data-translate="contactSubtitle">Get in touch for a consultation</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="contactAddress">Address</h4>
+                            <p data-translate="contactAddressValue">Salwa Road - Al Jazzera Petrol Station</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="contactPhone">Phone</h4>
+                            <p>+974 71900190</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="contactEmail">Email</h4>
+                            <p>info@almurqablaw.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-translate="contactHours">Working Hours</h4>
+                            <p data-translate="contactHoursValue">Sun - Thu: 8:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-translate="siteName">Al Murqab Law Firm</h3>
+                    <p data-translate="footerDesc">Your trusted partner in legal matters</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footerQuickLinks">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home" data-translate="navHome">Home</a></li>
+                        <li><a href="#about" data-translate="navAbout">About Us</a></li>
+                        <li><a href="#services" data-translate="navServices">Services</a></li>
+                        <li><a href="#contact" data-translate="navContact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="footerServices">Legal Services</h4>
+                    <ul>
+                        <li><a href="#" data-translate="serviceCorporate">Corporate Law</a></li>
+                        <li><a href="#" data-translate="serviceRealEstate">Real Estate Law</a></li>
+                        <li><a href="#" data-translate="serviceFamily">Family Law</a></li>
+                        <li><a href="#" data-translate="serviceCivil">Civil Litigation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-translate="footerCopyright">© 2024 Al Murqab Law Firm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fas fa-robot"></i>
+                <span data-translate="chatbotTitle">Legal Assistant</span>
+            </div>
+            <button class="chatbot-close" id="chatbotClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="bot-message">
+                <p data-translate="chatbotWelcome">Hello! I'm your legal assistant. How can I help you today?</p>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" data-translate-placeholder="chatbotPlaceholder" placeholder="Type your message...">
+            <button id="chatbotSend">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Chatbot Toggle Button -->
+    <button class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </button>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/974XXXXXXXX?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20legal%20services" 
+       class="whatsapp-float" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

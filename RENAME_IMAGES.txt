@@ -1,0 +1,75 @@
+📸 IMAGE OPTIMIZATION GUIDE
+=============================
+
+To make your slider super smooth and fast, please rename your image files:
+
+CURRENT FILENAMES:
+-----------------
+❌ Screenshot 2026-01-26 at 09-32-14 PowerPoint Presentation - كتيب المرقاب للمحاماه نسخه عربي.pdf.png
+❌ pexels-deepak-ramesha-294760-29450809.jpg
+❌ pexels-sora-shimazaki-5669602 (2).jpg
+
+
+RENAME TO:
+----------
+✅ slide1.png  (your first image)
+✅ slide2.jpg  (your second image)
+✅ slide3.jpg  (your third image)
+
+
+WHY RENAME?
+-----------
+1. ⚡ Faster loading (no special characters)
+2. 🚀 Better browser caching
+3. 🔧 Easier to maintain
+4. 🌐 Better compatibility
+5. 📱 Works better on all devices
+
+
+HOW TO RENAME:
+--------------
+Windows:
+1. Right-click on the image file
+2. Select "Rename"
+3. Type the new name (slide1.png, slide2.jpg, slide3.jpg)
+4. Press Enter
+
+Mac:
+1. Click on the image file
+2. Press Enter/Return
+3. Type the new name
+4. Press Enter/Return again
+
+
+OPTIMIZATION TIPS:
+------------------
+✅ Keep file sizes under 500KB for fast loading
+✅ Use JPG format for photos (smaller size)
+✅ Use PNG only if you need transparency
+✅ Recommended resolution: 1920x1080 pixels
+✅ Compress images before using (use tinypng.com)
+
+
+CURRENT OPTIMIZATIONS:
+----------------------
+✅ Lazy loading implemented
+✅ Hardware acceleration enabled
+✅ Smooth 0.8s transitions
+✅ 3-second auto-play
+✅ Loading placeholder (gradient)
+✅ Progressive image loading
+
+
+AFTER RENAMING:
+---------------
+Your slider will automatically work with the new names!
+No need to edit code - just refresh the page.
+
+
+ALTERNATIVE (If you don't want to rename):
+------------------------------------------
+You can keep current filenames, but update index.html:
+
+<div class="hero-slide active loading" data-bg="your-actual-filename.png">
+
+Replace in lines 45, 48, and 51 of index.html.

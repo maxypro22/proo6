@@ -1,0 +1,476 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Law - Al Murqab Law Firm</title>
+    <meta name="description" content="Expert commercial law services for commercial contracts, transactions, and disputes">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <style>
+        /* Service Detail Page Specific Styles */
+        .service-detail-hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #1a1a2e 100%);
+            padding: 140px 0 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-detail-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('pexels-ekaterina-bolovtsova-6077189.jpg') center/cover no-repeat;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .service-detail-hero .container {
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .service-breadcrumb a {
+            color: var(--accent-color);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .service-breadcrumb a:hover {
+            color: var(--accent-hover);
+        }
+
+        .service-breadcrumb i {
+            font-size: 12px;
+        }
+
+        .service-detail-title {
+            font-size: 48px;
+            color: var(--white);
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .service-detail-subtitle {
+            font-size: 20px;
+            color: rgba(255, 255, 255, 0.9);
+            line-height: 1.6;
+            max-width: 800px;
+        }
+
+        .service-detail-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--accent-color);
+            border-radius: 20px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: var(--white);
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        }
+
+        .service-content-section {
+            padding: 80px 0;
+        }
+
+        .service-content-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .service-main-content {
+            background: var(--white);
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .service-main-content h2 {
+            font-size: 32px;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .service-main-content h2::before {
+            content: '';
+            width: 5px;
+            height: 40px;
+            background: var(--accent-color);
+            border-radius: 3px;
+        }
+
+        .service-main-content h3 {
+            font-size: 24px;
+            color: var(--primary-color);
+            margin: 35px 0 20px;
+            font-weight: 600;
+        }
+
+        .service-main-content p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: var(--text-color);
+            margin-bottom: 20px;
+        }
+
+        .service-main-content ul {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+
+        .service-main-content ul li {
+            padding: 15px 0;
+            padding-left: 35px;
+            position: relative;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text-color);
+            border-bottom: 1px solid var(--light-gray);
+        }
+
+        .service-main-content ul li:last-child {
+            border-bottom: none;
+        }
+
+        .service-main-content ul li::before {
+            content: '\f058';
+            font-family: 'Font Awesome 6 Free';
+            font-weight: 900;
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+            font-size: 18px;
+        }
+
+        .service-image-container {
+            width: 100%;
+            height: 400px;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 40px 0;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .service-sidebar {
+            position: sticky;
+            top: 100px;
+        }
+
+        .service-cta-box {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #1a1a2e 100%);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            color: var(--white);
+            box-shadow: var(--shadow-lg);
+            margin-bottom: 30px;
+        }
+
+        .service-cta-box h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .service-cta-box p {
+            font-size: 15px;
+            margin-bottom: 25px;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        .service-cta-box .btn {
+            background: var(--accent-color);
+            color: var(--white);
+            padding: 15px 30px;
+            border-radius: 12px;
+            text-decoration: none;
+            display: inline-block;
+            font-weight: 600;
+            transition: var(--transition);
+            border: 2px solid var(--accent-color);
+        }
+
+        .service-cta-box .btn:hover {
+            background: transparent;
+            border-color: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        .related-services {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--medium-gray);
+        }
+
+        .related-services h3 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .related-service-item {
+            padding: 15px;
+            background: var(--light-gray);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            transition: var(--transition);
+            text-decoration: none;
+            display: block;
+            color: inherit;
+        }
+
+        .related-service-item:hover {
+            background: var(--accent-color);
+            color: var(--white);
+            transform: translateX(5px);
+        }
+
+        .related-service-item i {
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        .related-service-item span {
+            font-size: 15px;
+            font-weight: 500;
+        }
+
+        .service-highlight-box {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            padding: 30px;
+            border-radius: 16px;
+            border-left: 5px solid var(--accent-color);
+            margin: 30px 0;
+        }
+
+        .service-highlight-box h4 {
+            font-size: 20px;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .service-highlight-box p {
+            margin-bottom: 0;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .service-content-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+
+            .service-sidebar {
+                position: relative;
+                top: 0;
+            }
+
+            .service-detail-title {
+                font-size: 36px;
+            }
+
+            .service-main-content {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .service-detail-hero {
+                padding: 120px 0 60px;
+            }
+
+            .service-detail-title {
+                font-size: 32px;
+            }
+
+            .service-detail-subtitle {
+                font-size: 18px;
+            }
+
+            .service-main-content h2 {
+                font-size: 26px;
+            }
+
+            .service-main-content h3 {
+                font-size: 20px;
+            }
+
+            .service-image-container {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">AR</button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-balance-scale"></i>
+                    <span data-translate="siteName">Al Murqab Law Firm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html#home" data-translate="navHome">Home</a></li>
+                    <li><a href="index.html#about" data-translate="navAbout">About Us</a></li>
+                    <li><a href="index.html#services" data-translate="breadcrumbServices">Services</a></li>
+                    <li><a href="index.html#attorneys" data-translate="navAttorneys">Attorneys</a></li>
+                    <li><a href="index.html#contact" data-translate="navContact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Service Detail Hero -->
+    <section class="service-detail-hero">
+        <div class="container">
+            <div class="service-breadcrumb">
+                <a href="index.html" data-translate="breadcrumbHome">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <a href="index.html#services" data-translate="breadcrumbServices">Services</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Commercial Law</span>
+            </div>
+            <div class="service-detail-icon">
+                <i class="fas fa-briefcase"></i>
+            </div>
+            <h1 class="service-detail-title" data-translate="commercialLawTitle">Commercial Law</h1>
+            <p class="service-detail-subtitle" data-translate="commercialLawSubtitle">Comprehensive legal services in commercial law, including commercial contracts, commercial transactions, and commercial disputes</p>
+        </div>
+    </section>
+
+    <!-- Service Content -->
+    <section class="service-content-section">
+        <div class="container">
+            <div class="service-content-grid">
+                <!-- Main Content -->
+                <div class="service-main-content">
+                    <h2 data-translate="commercialLawMainTitle">Expert Commercial Law Services</h2>
+                    
+                    <p data-translate="commercialLawDescription">We provide comprehensive legal services in commercial law, including commercial contracts, commercial transactions, commercial disputes, and all commercial matters. We help businesses navigate complex commercial legal issues and ensure compliance with commercial regulations.</p>
+
+                    <div class="service-image-container">
+                        <img src="tega.jpg" loading="lazy" alt="Service Image">
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="service-sidebar">
+                    <div class="service-cta-box">
+                        <h3 data-translate="needAssistanceTitle">Need Legal Assistance?</h3>
+                        <p data-translate="needAssistanceText"></p>
+                        <a href="index.html#contact" class="btn" data-translate="btnGetConsultation">Contact Us </a>
+                    </div>
+
+                    <div class="related-services" style="margin-bottom: 30px;">
+                        <h3 data-translate="workingHoursTitle">Working Hours</h3>
+                        <p style="margin: 15px 0; padding: 12px; background: var(--light-gray); border-radius: 8px; font-size: 14px; line-height: 1.8;">
+                            <i class="fas fa-clock" style="margin-right: 8px; color: var(--accent-color);"></i>
+                            <span data-translate="workingHoursSunThu">Sunday - Thursday: 9:00 AM - 6:00 PM</span>
+                        </p>
+                        <p style="margin: 15px 0; padding: 12px; background: var(--light-gray); border-radius: 8px; font-size: 14px; line-height: 1.8;">
+                            <i class="fas fa-times-circle" style="margin-right: 8px; color: #dc3545;"></i>
+                            <span data-translate="workingHoursFriday">Friday: Closed</span>
+                        </p>
+                        <p style="margin: 15px 0; padding: 12px; background: var(--light-gray); border-radius: 8px; font-size: 14px; line-height: 1.8;">
+                            <i class="fas fa-clock" style="margin-right: 8px; color: var(--accent-color);"></i>
+                            <span data-translate="workingHoursSaturday">Saturday: 2:00 PM - 6:00 PM</span>
+                        </p>
+                    </div>
+
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-balance-scale"></i>
+                        <span>Al Murqab Law Firm</span>
+                    </div>
+                    <p></p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="quickLinksTitle">Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home" data-translate="navHome">Home</a></li>
+                        <li><a href="index.html#about" data-translate="navAbout">About Us</a></li>
+                        <li><a href="index.html#services" data-translate="breadcrumbServices">Services</a></li>
+                        <li><a href="index.html#contact" data-translate="navContact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-translate="contactInfoTitle">Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> +974 71900190</p>
+                    <p><i class="fas fa-envelope"></i> info@almurqablaw.com</p>
+                    
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Al Murqab Law Firm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
